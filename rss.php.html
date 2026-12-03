@@ -5,6 +5,26 @@
     <link>http://:</link>
     <description>Show Mesa progress for the OpenGL, OpenGL ES, Vulkan and OpenCL drivers implementations into an easy to read HTML page.</description>
     <item>
+      <title><![CDATA[dzn: Advertise VK_KHR_variable_pointers]]></title>
+      <link>http://:?commit=1fca287124ab5e20c38a4bf0b96abfd8ee9cce09</link>
+      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
+index 5d6de3537f3..42085fafb74 100644
+--- a/docs/features.txt
++++ b/docs/features.txt
+@@ -466,7 +466,7 @@ Vulkan 1.1 -- all DONE: anv, hk, kk, lvp, nvk, panvk, pvr, radv, tu, vn
+   VK_KHR_sampler_ycbcr_conversion                       DONE (anv, hasvk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
+   VK_KHR_shader_draw_parameters                         DONE (anv, dzn, hasvk, lvp, nvk, panvk, pvr, radv, tu, vn)
+   VK_KHR_storage_buffer_storage_class                   DONE (anv, dzn, hasvk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
+-  VK_KHR_variable_pointers                              DONE (anv, hasvk, lvp, nvk, panvk, radv, tu, v3dv, vn)
++  VK_KHR_variable_pointers                              DONE (anv, dzn, hasvk, lvp, nvk, panvk, radv, tu, v3dv, vn)
+ 
+ Vulkan 1.2 -- all DONE: anv, hk, nvk, panvk, pvr, tu, vn
+ 
+</pre>]]></description>
+      <guid isPermaLink="false">http://:?commit=1fca287124ab5e20c38a4bf0b96abfd8ee9cce09</guid>
+      <pubDate>Tue, 01 Dec 2026 16:58:13 +0000</pubDate>
+    </item>
+    <item>
       <title><![CDATA[panvk/v9+: advertise EXT_descriptor_buffer]]></title>
       <link>http://:?commit=e233d9a0f56c897fcb9f82b7fb4441842db6299c</link>
       <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
@@ -20,6 +40,7 @@ index 3ec047c4748..5d6de3537f3 100644
    VK_EXT_descriptor_heap                                DONE (anv, lvp, radv, vn)
    VK_EXT_device_address_binding_report                  DONE (anv, panvk, radv, tu)
    VK_EXT_device_fault                                   DONE (radv)
+
 </pre>]]></description>
       <guid isPermaLink="false">http://:?commit=e233d9a0f56c897fcb9f82b7fb4441842db6299c</guid>
       <pubDate>Fri, 27 Nov 2026 12:46:47 +0000</pubDate>
@@ -1866,78 +1887,6 @@ index 282cce45994..495b474c3a7 100644
 </pre>]]></description>
       <guid isPermaLink="false">http://:?commit=c0682c54768a5e247c6627fc3b632eb81b7af2a4</guid>
       <pubDate>Wed, 02 Sep 2026 17:52:02 +0000</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[panfrost: enable ASTC decode mode on Bifrost (v7)]]></title>
-      <link>http://:?commit=86e10b67e3ac604330e810760a348d88a1840c88</link>
-      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
-index da4948a8ceb..282cce45994 100644
---- a/docs/features.txt
-+++ b/docs/features.txt
-@@ -340,7 +340,7 @@ Khronos, ARB, and OES extensions that are not part of any OpenGL or OpenGL ES ve
-   GL_EXT_shader_pixel_local_storage                     DONE (panfrost/v6+)
-   GL_EXT_shader_realtime_clock                          DONE (panfrost/v6+)
-   GL_EXT_sRGB_write_control                             DONE (all drivers that support GLES 3.0+)
--  GL_EXT_texture_compression_astc_decode_mode           DONE (panfrost)
-+  GL_EXT_texture_compression_astc_decode_mode           DONE (panfrost/v7+)
-   GL_EXT_texture_norm16                                 DONE (freedreno, r600, radeonsi, nvc0, softpipe, llvmpipe, virgl, zink, iris, crocus, v3d, panfrost)
-   GL_EXT_texture_sRGB_R8                                DONE (all drivers that support GLES 3.0+)
-   GL_EXT_texture_shadow_lod                             DONE (asahi, crocus/gen6+, iris, llvmpipe, nvc0, radeonsi, r600/evergreen+, virgl)
-
-</pre>]]></description>
-      <guid isPermaLink="false">http://:?commit=86e10b67e3ac604330e810760a348d88a1840c88</guid>
-      <pubDate>Mon, 31 Aug 2026 18:39:24 +0000</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[panvk: Implement VK_KHR_shader_constant_data]]></title>
-      <link>http://:?commit=856259554e689ef76f9f6aca22ae5e89a2565811</link>
-      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
-index ec291f26c0b..da4948a8ceb 100644
---- a/docs/features.txt
-+++ b/docs/features.txt
-@@ -584,7 +584,7 @@ Khronos extensions that are not part of any Vulkan version:
-   VK_KHR_shader_abort                                   DONE (radv)
-   VK_KHR_shader_bfloat16                                DONE (anv/gfx12.5+, radv/gfx12+, vn)
-   VK_KHR_shader_clock                                   DONE (anv, hasvk, lvp, nvk, panvk, radv, tu, vn)
--  VK_KHR_shader_constant_data                           DONE (anv, radv, vn)
-+  VK_KHR_shader_constant_data                           DONE (anv, panvk, radv, vn)
-   VK_KHR_shader_fma                                     DONE (anv, kk, nvk, panvk, pvr, radv, vn)
-   VK_KHR_shader_maximal_reconvergence                   DONE (anv, hk, kk, lvp, nvk, panvk/v10+, radv, v3dv, vn)
-   VK_KHR_shader_quad_control                            DONE (anv, hk, lvp, nvk, panvk/v10+, radv, v3dv/vc7+, vn)
-
-</pre>]]></description>
-      <guid isPermaLink="false">http://:?commit=856259554e689ef76f9f6aca22ae5e89a2565811</guid>
-      <pubDate>Mon, 31 Aug 2026 09:19:11 +0000</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[etnaviv: Expose multisample textures on halti5]]></title>
-      <link>http://:?commit=bdc3d65bf1f0426093364ad3052090550df899ae</link>
-      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
-index 28c0db8f937..ec291f26c0b 100644
---- a/docs/features.txt
-+++ b/docs/features.txt
-@@ -91,7 +91,7 @@ GL 3.2, GLSL 1.50 --- all DONE: freedreno, nv50, nvc0, r600, radeonsi, llvmpipe,
-   GL_ARB_fragment_coord_conventions (Frag shader coord) DONE (v3d, vc4, panfrost, lima, crocus)
-   GL_ARB_provoking_vertex (Provoking vertex)            DONE (v3d, vc4, panfrost, lima, crocus)
-   GL_ARB_seamless_cube_map (Seamless cubemaps)          DONE (panfrost, crocus, etnaviv/SEAMLESS_CUBE_MAP)
--  GL_ARB_texture_multisample (Multisample textures)     DONE (freedreno/a5xx+, v3d, vc4, panfrost)
-+  GL_ARB_texture_multisample (Multisample textures)     DONE (freedreno/a5xx+, v3d, vc4, panfrost, etnaviv/HALTI5)
-   GL_ARB_depth_clamp (Frag depth clamp)                 DONE (panfrost, crocus, v3d/vc7+)
-   GL_ARB_sync (Fence objects)                           DONE (v3d, vc4, panfrost, lima, crocus)
-   GLX_ARB_create_context_profile                        DONE
-@@ -255,7 +255,7 @@ GLES3.1, GLSL ES 3.1 -- all DONE: freedreno/a5xx+, nvc0, r600, radeonsi, virgl,
-   GL_ARB_shading_language_packing                       DONE (all drivers)
-   GL_ARB_separate_shader_objects                        DONE (all drivers)
-   GL_ARB_stencil_texturing                              DONE (freedreno, nv50)
--  GL_ARB_texture_multisample (Multisample textures)     DONE (freedreno/a5xx+, nv50, crocus/gen6+)
-+  GL_ARB_texture_multisample (Multisample textures)     DONE (freedreno/a5xx+, nv50, crocus/gen6+, etnaviv/HALTI5)
-   GL_ARB_texture_storage_multisample                    DONE (all drivers that support GL_ARB_texture_multisample)
-   GL_ARB_vertex_attrib_binding                          DONE (all drivers)
-   GS5 Enhanced textureGather                            DONE (freedreno, crocus/gen7+)
-
-</pre>]]></description>
-      <guid isPermaLink="false">http://:?commit=bdc3d65bf1f0426093364ad3052090550df899ae</guid>
-      <pubDate>Sat, 29 Aug 2026 18:55:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
