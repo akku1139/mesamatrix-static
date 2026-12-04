@@ -5,6 +5,84 @@
     <link>http://:</link>
     <description>Show Mesa progress for the OpenGL, OpenGL ES, Vulkan and OpenCL drivers implementations into an easy to read HTML page.</description>
     <item>
+      <title><![CDATA[docs: mark GL_EXT_YUV_target as done for panfrost/v9+]]></title>
+      <link>http://:?commit=c44576a80007fea2a86bd677d52e59323a4a7b6e</link>
+      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
+index 5aa1c380cef..8b8317d68ad 100644
+--- a/docs/features.txt
++++ b/docs/features.txt
+@@ -348,7 +348,7 @@ Khronos, ARB, and OES extensions that are not part of any OpenGL or OpenGL ES ve
+   GL_EXT_texture_sRGB_R8                                DONE (all drivers that support GLES 3.0+)
+   GL_EXT_texture_shadow_lod                             DONE (asahi, crocus/gen6+, iris, llvmpipe, nvc0, radeonsi, r600/evergreen+, v3d, virgl)
+   GL_EXT_texture_view                                   DONE (all drivers that support GL_OES_texture_view)
+-  GL_EXT_YUV_target                                     DONE (freedreno/a6xx+)
++  GL_EXT_YUV_target                                     DONE (freedreno/a6xx+, panfrost/v9+)
+   GL_KHR_blend_equation_advanced_coherent               DONE (freedreno/a5xx+, llvmpipe, panfrost, zink, asahi, iris/gen9+, v3d)
+   GL_KHR_robust_buffer_access_behavior                  DONE (panfrost, llvmpipe, virgl)
+   GL_KHR_shader_subgroup                                DONE (radeonsi, zink, asahi, iris/gen9+)
+</pre>]]></description>
+      <guid isPermaLink="false">http://:?commit=c44576a80007fea2a86bd677d52e59323a4a7b6e</guid>
+      <pubDate>Thu, 03 Dec 2026 11:06:51 +0000</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[docs: add freedreno to cl_khr_external_memory]]></title>
+      <link>http://:?commit=111f037ed505dd4a3676ea050036468902b27e2f</link>
+      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
+index 5c13adb3b8a..5aa1c380cef 100644
+--- a/docs/features.txt
++++ b/docs/features.txt
+@@ -899,9 +899,9 @@ Rusticl extensions:
+   cl_khr_egl_image                                      not started
+   cl_khr_expect_assume                                  in progress (hints are ignored)
+   cl_khr_extended_async_copies                          not started
+-  cl_khr_external_memory                                DONE (iris, radeonsi, zink)
+-  cl_khr_external_memory_dma_buf                        DONE (iris, radeonsi, zink)
+-  cl_khr_external_memory_opaque_fd                      DONE (iris, radeonsi, zink)
++  cl_khr_external_memory                                DONE (freedreno, iris, radeonsi, zink)
++  cl_khr_external_memory_dma_buf                        DONE (freedreno, iris, radeonsi, zink)
++  cl_khr_external_memory_opaque_fd                      DONE (freedreno, iris, radeonsi, zink)
+   cl_khr_external_memory_win32                          not started
+   cl_khr_external_semaphore                             DONE (asahi, freedreno, iris, radeonsi, zink)
+   cl_khr_external_semaphore_opaque_fd                   not started
+
+</pre>]]></description>
+      <guid isPermaLink="false">http://:?commit=111f037ed505dd4a3676ea050036468902b27e2f</guid>
+      <pubDate>Wed, 02 Dec 2026 16:11:34 +0000</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[docs: add freedreno to the CL semaphore extensions]]></title>
+      <link>http://:?commit=2a33d0e0628fb98c00d5068949c3470188d35d73</link>
+      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
+index 42085fafb74..5c13adb3b8a 100644
+--- a/docs/features.txt
++++ b/docs/features.txt
+@@ -903,9 +903,9 @@ Rusticl extensions:
+   cl_khr_external_memory_dma_buf                        DONE (iris, radeonsi, zink)
+   cl_khr_external_memory_opaque_fd                      DONE (iris, radeonsi, zink)
+   cl_khr_external_memory_win32                          not started
+-  cl_khr_external_semaphore                             DONE (asahi, iris, radeonsi, zink)
++  cl_khr_external_semaphore                             DONE (asahi, freedreno, iris, radeonsi, zink)
+   cl_khr_external_semaphore_opaque_fd                   not started
+-  cl_khr_external_semaphore_sync_fd                     DONE (asahi, iris, radeonsi, zink)
++  cl_khr_external_semaphore_sync_fd                     DONE (asahi, freedreno, iris, radeonsi, zink)
+   cl_khr_external_semaphore_win32                       not started
+   cl_khr_fp16                                           DONE (asahi, freedreno, llvmpipe, panfrost, radeonsi, zink)
+   cl_khr_gl_depth_images                                not started
+@@ -921,7 +921,7 @@ Rusticl extensions:
+   cl_khr_mipmap_image_writes                            not started
+   cl_khr_pci_bus_info                                   DONE (iris, nvc0, radeonsi, zink)
+   cl_khr_priority_hints                                 DONE (asahi, freedreno, iris, panfrost, radeonsi)
+-  cl_khr_semaphore                                      DONE (asahi, iris, radeonsi, zink)
++  cl_khr_semaphore                                      DONE (asahi, freedreno, iris, radeonsi, zink)
+   cl_khr_spirv_extended_debug_info                      not started
+   cl_khr_spirv_linkonce_odr                             DONE
+   cl_khr_spirv_no_integer_wrap_decoration               DONE
+
+</pre>]]></description>
+      <guid isPermaLink="false">http://:?commit=2a33d0e0628fb98c00d5068949c3470188d35d73</guid>
+      <pubDate>Wed, 02 Dec 2026 16:11:34 +0000</pubDate>
+    </item>
+    <item>
       <title><![CDATA[dzn: Advertise VK_KHR_variable_pointers]]></title>
       <link>http://:?commit=1fca287124ab5e20c38a4bf0b96abfd8ee9cce09</link>
       <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
@@ -20,6 +98,7 @@ index 5d6de3537f3..42085fafb74 100644
  
  Vulkan 1.2 -- all DONE: anv, hk, nvk, panvk, pvr, tu, vn
  
+
 </pre>]]></description>
       <guid isPermaLink="false">http://:?commit=1fca287124ab5e20c38a4bf0b96abfd8ee9cce09</guid>
       <pubDate>Tue, 01 Dec 2026 16:58:13 +0000</pubDate>
@@ -1866,27 +1945,6 @@ index 495b474c3a7..f4b09e1b8ae 100644
 </pre>]]></description>
       <guid isPermaLink="false">http://:?commit=2b46f539b25cf711f596888835c9aefdf80935af</guid>
       <pubDate>Tue, 08 Sep 2026 12:52:27 +0000</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[freedreno/a5xx: implement dual-source blending]]></title>
-      <link>http://:?commit=c0682c54768a5e247c6627fc3b632eb81b7af2a4</link>
-      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
-index 282cce45994..495b474c3a7 100644
---- a/docs/features.txt
-+++ b/docs/features.txt
-@@ -99,7 +99,7 @@ GL 3.2, GLSL 1.50 --- all DONE: freedreno, nv50, nvc0, r600, radeonsi, llvmpipe,
- 
- GL 3.3, GLSL 3.30 --- all DONE: freedreno, nv50, nvc0, r600, radeonsi, llvmpipe, softpipe, virgl, zink, d3d12, iris, crocus/gen6+, asahi
- 
--  GL_ARB_blend_func_extended                            DONE (freedreno/a3xx, freedreno/a6xx, v3d, panfrost, lima)
-+  GL_ARB_blend_func_extended                            DONE (freedreno/a3xx, freedreno/a5xx+, v3d, panfrost, lima)
-   GL_ARB_explicit_attrib_location                       DONE (all drivers that support GLSL)
-   GL_ARB_occlusion_query2                               DONE (v3d, panfrost)
-   GL_ARB_sampler_objects                                DONE (all drivers)
-
-</pre>]]></description>
-      <guid isPermaLink="false">http://:?commit=c0682c54768a5e247c6627fc3b632eb81b7af2a4</guid>
-      <pubDate>Wed, 02 Sep 2026 17:52:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
