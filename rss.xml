@@ -5,6 +5,26 @@
     <link>http://:</link>
     <description>Show Mesa progress for the OpenGL, OpenGL ES, Vulkan and OpenCL drivers implementations into an easy to read HTML page.</description>
     <item>
+      <title><![CDATA[pvr: Implement VK_EXT_memory_budget]]></title>
+      <link>http://:?commit=c2f1a5aa3cc2c205b963d8b7bf1532ec9ce20cb3</link>
+      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
+index c08645bff84..3b0d516d9ed 100644
+--- a/docs/features.txt
++++ b/docs/features.txt
+@@ -670,7 +670,7 @@ Khronos extensions that are not part of any Vulkan version:
+   VK_EXT_line_rasterization                             DONE (anv, hasvk, hk, kk, nvk, panvk, pvr, lvp, radv, tu, v3dv, vn)
+   VK_EXT_load_store_op_none                             DONE (anv, hk, kk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
+   VK_EXT_map_memory_placed                              DONE (anv, hk, kk, nvk, panvk, pvr, radv, tu, vn)
+-  VK_EXT_memory_budget                                  DONE (anv, dzn, hasvk, kk, lvp, nvk, panvk, radv, tu, v3dv, vn)
++  VK_EXT_memory_budget                                  DONE (anv, dzn, hasvk, kk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
+   VK_EXT_memory_priority                                DONE (lvp, radv)
+   VK_EXT_mesh_shader                                    DONE (anv/gfx12.5+, lvp, nvk, radv, vn)
+   VK_EXT_metal_surface                                  DONE (kk, lvp)
+</pre>]]></description>
+      <guid isPermaLink="false">http://:?commit=c2f1a5aa3cc2c205b963d8b7bf1532ec9ce20cb3</guid>
+      <pubDate>Thu, 10 Dec 2026 11:34:29 +0000</pubDate>
+    </item>
+    <item>
       <title><![CDATA[radv: advertise VK_EXT_shader_early_and_late_fragment_tests]]></title>
       <link>http://:?commit=2fef7cf79188f5e0dae6b7f118e7c5c0cd0fcf57</link>
       <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
@@ -19,6 +39,7 @@ index 4a3bd6b2d9c..c08645bff84 100644
    VK_EXT_shader_float8                                  DONE (radv/gfx12+, vn)
    VK_EXT_shader_image_atomic_int64                      DONE (anv, lvp, nvk, panvk/v9+, radv, tu/a740+, vn)
    VK_EXT_shader_module_identifier                       DONE (anv, hasvk, hk, nvk, panvk, radv, tu, v3dv)
+
 </pre>]]></description>
       <guid isPermaLink="false">http://:?commit=2fef7cf79188f5e0dae6b7f118e7c5c0cd0fcf57</guid>
       <pubDate>Tue, 08 Dec 2026 14:55:25 +0000</pubDate>
@@ -1845,69 +1866,6 @@ index ab16fc06ffe..d041eb379db 100644
 </pre>]]></description>
       <guid isPermaLink="false">http://:?commit=3276430e95275c7508a63ea5c610408042ad1a2c</guid>
       <pubDate>Tue, 15 Sep 2026 05:44:06 +0000</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[radv: Support DRM format modifiers on GFX6-8]]></title>
-      <link>http://:?commit=c4075f7c3153b3a40145e5dc7f9af221020fa909</link>
-      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
-index c7405329df6..ab16fc06ffe 100644
---- a/docs/features.txt
-+++ b/docs/features.txt
-@@ -657,7 +657,7 @@ Khronos extensions that are not part of any Vulkan version:
-   VK_EXT_image_2d_view_of_3d                            DONE (anv, hasvk, hk, kk, lvp, nvk, panvk, pvr, radv, tu, vn)
-   VK_EXT_image_compression_control                      DONE (anv/gfx12-, radv, tu)
-   VK_EXT_image_compression_control_swapchain            DONE (radv, tu)
--  VK_EXT_image_drm_format_modifier                      DONE (anv, hasvk, hk, lvp, nvk, panvk, pvr, radv/gfx9+, tu, v3dv, vn)
-+  VK_EXT_image_drm_format_modifier                      DONE (anv, hasvk, hk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
-   VK_EXT_image_sliced_view_of_3d                        DONE (anv, hk, lvp, nvk, panvk, radv/gfx10+, vn)
-   VK_EXT_image_view_min_lod                             DONE (anv, hasvk, hk, nvk, panvk, radv, tu, vn)
-   VK_EXT_index_type_uint8                               DONE (anv, hasvk, hk, kk, nvk, lvp, panvk, pvr, radv/gfx8+, tu, v3dv, vn)
-
-</pre>]]></description>
-      <guid isPermaLink="false">http://:?commit=c4075f7c3153b3a40145e5dc7f9af221020fa909</guid>
-      <pubDate>Thu, 10 Sep 2026 20:06:39 +0000</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[radv: enable VK_KHR_performance_query on GFX12]]></title>
-      <link>http://:?commit=667584bca36c11db3c930700c7f4eb63aab83f78</link>
-      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
-index 13092755fc6..c7405329df6 100644
---- a/docs/features.txt
-+++ b/docs/features.txt
-@@ -568,7 +568,7 @@ Khronos extensions that are not part of any Vulkan version:
-   VK_KHR_maintenance9                                   DONE (anv, hk, kk, lvp, nvk, panvk, radv, tu, vn)
-   VK_KHR_maintenance10                                  DONE (anv, kk, lvp, nvk, radv, vn)
-   VK_KHR_maintenance11                                  DONE (anv, lvp, radv, vn)
--  VK_KHR_performance_query                              DONE (anv, radv/gfx10.3, radv/gfx11, tu, v3dv)
-+  VK_KHR_performance_query                              DONE (anv, radv/gfx10.3+, tu, v3dv)
-   VK_KHR_pipeline_binary                                DONE (anv, hk, nvk, panvk, radv)
-   VK_KHR_pipeline_executable_properties                 DONE (anv, hasvk, hk, nvk, panvk, pvr, radv, tu, v3dv)
-   VK_KHR_pipeline_library                               DONE (anv, hk, lvp, nvk, panvk, radv, tu, vn)
-
-</pre>]]></description>
-      <guid isPermaLink="false">http://:?commit=667584bca36c11db3c930700c7f4eb63aab83f78</guid>
-      <pubDate>Thu, 10 Sep 2026 15:36:31 +0000</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[freedreno/a5xx: advertise ARB/OES_copy_image]]></title>
-      <link>http://:?commit=5123fada43880534fe96022da4e4988243dfe0cc</link>
-      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
-index e0e264f21fb..13092755fc6 100644
---- a/docs/features.txt
-+++ b/docs/features.txt
-@@ -172,7 +172,7 @@ GL 4.3, GLSL 4.30 -- all DONE: freedreno/a6xx, nvc0, r600, radeonsi, llvmpipe, v
-   GL_ARB_ES3_compatibility                              DONE (all drivers that support GLSL 3.30)
-   GL_ARB_clear_buffer_object                            DONE (all drivers)
-   GL_ARB_compute_shader                                 DONE (freedreno/a5xx+, softpipe, crocus/gen7+)
--  GL_ARB_copy_image                                     DONE (freedreno/a6xx, nv50, softpipe, v3d, panfrost, crocus)
-+  GL_ARB_copy_image                                     DONE (freedreno/a5xx+, nv50, softpipe, v3d, panfrost, crocus)
-   GL_KHR_debug                                          DONE (all drivers)
-   GL_ARB_explicit_uniform_location                      DONE (all drivers that support GLSL)
-   GL_ARB_fragment_layer_viewport                        DONE (freedreno/a6xx, nv50, softpipe, crocus/gen6+)
-
-</pre>]]></description>
-      <guid isPermaLink="false">http://:?commit=5123fada43880534fe96022da4e4988243dfe0cc</guid>
-      <pubDate>Wed, 09 Sep 2026 15:36:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
