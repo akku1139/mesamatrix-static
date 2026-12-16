@@ -1379,3 +1379,4 @@
 [2026-12-09T18:10:07.238422+00:00] cli.parse.WARNING: URL "https://docs.vulkan.org/refpages/latest/refpages/source/VK_GOOGLE_display_timing.html" is invalid (reason: "HTTP/1.1 403 Forbidden") [] []
 [2026-12-09T18:10:07.435059+00:00] cli.parse.WARNING: URL "https://docs.vulkan.org/refpages/latest/refpages/source/VK_NV_shader_atomic_float16_vector.html" is invalid (reason: "HTTP/1.1 403 Forbidden") [] []
 [2026-12-16T00:35:52.547974+00:00] cli.parse.WARNING: URL "https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_external_semaphore_drm_syncobj.html" is invalid (reason: "HTTP/1.1 403 Forbidden") [] []
+[2026-12-16T15:31:19.878985+00:00] cli.parse.WARNING: URL "https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_image_tiling_control.html" is invalid (reason: "HTTP/1.1 403 Forbidden") [] []
