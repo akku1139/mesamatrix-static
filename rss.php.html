@@ -5,6 +5,130 @@
     <link>http://:</link>
     <description>Show Mesa progress for the OpenGL, OpenGL ES, Vulkan and OpenCL drivers implementations into an easy to read HTML page.</description>
     <item>
+      <title><![CDATA[pvr: implement EXT_device_address_binding_report]]></title>
+      <link>http://:?commit=dfcdd914b5dbc42e42b9657371a7fc026099fec6</link>
+      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
+index 8b17dd8320c..8b39f0906da 100644
+--- a/docs/features.txt
++++ b/docs/features.txt
+@@ -635,7 +635,7 @@ Khronos extensions that are not part of any Vulkan version:
+   VK_EXT_depth_range_unrestricted                       DONE (anv/gen20+, nvk, radv, lvp, vn)
+   VK_EXT_descriptor_buffer                              DONE (anv, lvp, nvk, panvk/v9+, radv, tu)
+   VK_EXT_descriptor_heap                                DONE (anv, lvp, radv, vn)
+-  VK_EXT_device_address_binding_report                  DONE (anv, panvk, radv, tu)
++  VK_EXT_device_address_binding_report                  DONE (anv, panvk, pvr, radv, tu)
+   VK_EXT_device_fault                                   DONE (radv)
+   VK_EXT_device_generated_commands                      DONE (anv, lvp, nvk/Turing+, radv/gfx8+)
+   VK_EXT_device_memory_report                           DONE (anv, panvk, pvr, radv, tu, v3dv, vn)
+</pre>]]></description>
+      <guid isPermaLink="false">http://:?commit=dfcdd914b5dbc42e42b9657371a7fc026099fec6</guid>
+      <pubDate>Mon, 14 Dec 2026 15:30:48 +0000</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[panvk: advertise VK_EXT_external_semaphore_drm_syncobj]]></title>
+      <link>http://:?commit=c7769f63f7330d2ab08c39f10ec60948545cac79</link>
+      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
+index f208bbab001..8b17dd8320c 100644
+--- a/docs/features.txt
++++ b/docs/features.txt
+@@ -649,7 +649,7 @@ Khronos extensions that are not part of any Vulkan version:
+   VK_EXT_external_memory_dma_buf                        DONE (anv, hasvk, hk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
+   VK_EXT_external_memory_host                           DONE (anv, dzn, hasvk, kk, lvp, radv)
+   VK_EXT_external_memory_metal                          DONE (kk)
+-  VK_EXT_external_semaphore_drm_syncobj                 DONE (anv, hasvk, nvk, radv)
++  VK_EXT_external_semaphore_drm_syncobj                 DONE (anv, hasvk, nvk, panvk, radv)
+   VK_EXT_filter_cubic                                   DONE (tu/a650+, vn)
+   VK_EXT_fragment_density_map                           DONE (tu)
+   VK_EXT_fragment_density_map_offset                    DONE (tu)
+
+</pre>]]></description>
+      <guid isPermaLink="false">http://:?commit=c7769f63f7330d2ab08c39f10ec60948545cac79</guid>
+      <pubDate>Mon, 14 Dec 2026 10:02:13 +0000</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[anv/hasvk: advertise VK_EXT_external_semaphore_drm_syncobj]]></title>
+      <link>http://:?commit=fe7330375a879cde121b1a8d572b9473106be77d</link>
+      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
+index 4ab396bcd96..f208bbab001 100644
+--- a/docs/features.txt
++++ b/docs/features.txt
+@@ -649,7 +649,7 @@ Khronos extensions that are not part of any Vulkan version:
+   VK_EXT_external_memory_dma_buf                        DONE (anv, hasvk, hk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
+   VK_EXT_external_memory_host                           DONE (anv, dzn, hasvk, kk, lvp, radv)
+   VK_EXT_external_memory_metal                          DONE (kk)
+-  VK_EXT_external_semaphore_drm_syncobj                 DONE (nvk, radv)
++  VK_EXT_external_semaphore_drm_syncobj                 DONE (anv, hasvk, nvk, radv)
+   VK_EXT_filter_cubic                                   DONE (tu/a650+, vn)
+   VK_EXT_fragment_density_map                           DONE (tu)
+   VK_EXT_fragment_density_map_offset                    DONE (tu)
+
+</pre>]]></description>
+      <guid isPermaLink="false">http://:?commit=fe7330375a879cde121b1a8d572b9473106be77d</guid>
+      <pubDate>Mon, 14 Dec 2026 10:02:13 +0000</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[nvk: advertise VK_EXT_external_semaphore_drm_syncobj]]></title>
+      <link>http://:?commit=fff07d4d1a1b581e8850190f0ba48b8d53cab036</link>
+      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
+index ebe72b4d94d..4ab396bcd96 100644
+--- a/docs/features.txt
++++ b/docs/features.txt
+@@ -649,7 +649,7 @@ Khronos extensions that are not part of any Vulkan version:
+   VK_EXT_external_memory_dma_buf                        DONE (anv, hasvk, hk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
+   VK_EXT_external_memory_host                           DONE (anv, dzn, hasvk, kk, lvp, radv)
+   VK_EXT_external_memory_metal                          DONE (kk)
+-  VK_EXT_external_semaphore_drm_syncobj                 DONE (radv)
++  VK_EXT_external_semaphore_drm_syncobj                 DONE (nvk, radv)
+   VK_EXT_filter_cubic                                   DONE (tu/a650+, vn)
+   VK_EXT_fragment_density_map                           DONE (tu)
+   VK_EXT_fragment_density_map_offset                    DONE (tu)
+
+</pre>]]></description>
+      <guid isPermaLink="false">http://:?commit=fff07d4d1a1b581e8850190f0ba48b8d53cab036</guid>
+      <pubDate>Mon, 14 Dec 2026 10:02:13 +0000</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[radv: advertise VK_EXT_external_semaphore_drm_syncobj]]></title>
+      <link>http://:?commit=3cd090c73518f0f3e172054c671341f35b4ef1cc</link>
+      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
+index 14dff298109..ebe72b4d94d 100644
+--- a/docs/features.txt
++++ b/docs/features.txt
+@@ -649,7 +649,7 @@ Khronos extensions that are not part of any Vulkan version:
+   VK_EXT_external_memory_dma_buf                        DONE (anv, hasvk, hk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
+   VK_EXT_external_memory_host                           DONE (anv, dzn, hasvk, kk, lvp, radv)
+   VK_EXT_external_memory_metal                          DONE (kk)
+-  VK_EXT_external_semaphore_drm_syncobj                 DONE (core only)
++  VK_EXT_external_semaphore_drm_syncobj                 DONE (radv)
+   VK_EXT_filter_cubic                                   DONE (tu/a650+, vn)
+   VK_EXT_fragment_density_map                           DONE (tu)
+   VK_EXT_fragment_density_map_offset                    DONE (tu)
+
+</pre>]]></description>
+      <guid isPermaLink="false">http://:?commit=3cd090c73518f0f3e172054c671341f35b4ef1cc</guid>
+      <pubDate>Mon, 14 Dec 2026 10:02:13 +0000</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[vulkan/sync: Implement VK_EXT_external_semaphore_drm_syncobj]]></title>
+      <link>http://:?commit=adbb91962cd2af8a0713b3121e98afdb7eca0fa2</link>
+      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
+index 3b0d516d9ed..14dff298109 100644
+--- a/docs/features.txt
++++ b/docs/features.txt
+@@ -649,6 +649,7 @@ Khronos extensions that are not part of any Vulkan version:
+   VK_EXT_external_memory_dma_buf                        DONE (anv, hasvk, hk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
+   VK_EXT_external_memory_host                           DONE (anv, dzn, hasvk, kk, lvp, radv)
+   VK_EXT_external_memory_metal                          DONE (kk)
++  VK_EXT_external_semaphore_drm_syncobj                 DONE (core only)
+   VK_EXT_filter_cubic                                   DONE (tu/a650+, vn)
+   VK_EXT_fragment_density_map                           DONE (tu)
+   VK_EXT_fragment_density_map_offset                    DONE (tu)
+
+</pre>]]></description>
+      <guid isPermaLink="false">http://:?commit=adbb91962cd2af8a0713b3121e98afdb7eca0fa2</guid>
+      <pubDate>Mon, 14 Dec 2026 10:02:12 +0000</pubDate>
+    </item>
+    <item>
       <title><![CDATA[pvr: Implement VK_EXT_memory_budget]]></title>
       <link>http://:?commit=c2f1a5aa3cc2c205b963d8b7bf1532ec9ce20cb3</link>
       <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
@@ -20,6 +144,7 @@ index c08645bff84..3b0d516d9ed 100644
    VK_EXT_memory_priority                                DONE (lvp, radv)
    VK_EXT_mesh_shader                                    DONE (anv/gfx12.5+, lvp, nvk, radv, vn)
    VK_EXT_metal_surface                                  DONE (kk, lvp)
+
 </pre>]]></description>
       <guid isPermaLink="false">http://:?commit=c2f1a5aa3cc2c205b963d8b7bf1532ec9ce20cb3</guid>
       <pubDate>Thu, 10 Dec 2026 11:34:29 +0000</pubDate>
@@ -1834,38 +1959,6 @@ index d041eb379db..51e7eeac240 100644
 </pre>]]></description>
       <guid isPermaLink="false">http://:?commit=a440221da3a37e3c4c05d56f1aecfbab7ccf7aa0</guid>
       <pubDate>Wed, 16 Sep 2026 15:13:10 +0000</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[etnaviv: Report GLSL 1.30 on halti2 and later]]></title>
-      <link>http://:?commit=3276430e95275c7508a63ea5c610408042ad1a2c</link>
-      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
-index ab16fc06ffe..d041eb379db 100644
---- a/docs/features.txt
-+++ b/docs/features.txt
-@@ -49,7 +49,7 @@ GL 3.0, GLSL 1.30 --- all DONE: freedreno, nv50, nvc0, r600, radeonsi, llvmpipe,
-   GL_ARB_framebuffer_object (Framebuffer objects)       DONE (v3d, vc4, etnaviv)
-   GL_ARB_half_float_pixel                               DONE (all drivers)
-   GL_ARB_half_float_vertex                              DONE (v3d, vc4, lima, etnaviv)
--  GL_EXT_texture_integer                                DONE (v3d)
-+  GL_EXT_texture_integer                                DONE (v3d, etnaviv/HALTI2)
-   GL_EXT_texture_array                                  DONE (v3d, etnaviv/HALTI0)
-   GL_EXT_draw_buffers2 (Per-buffer blend and masks)     DONE (v3d, etnaviv/HALTI5)
-   GL_EXT_texture_compression_rgtc                       DONE (all drivers that support GL_EXT_texture_snorm)
-@@ -103,8 +103,8 @@ GL 3.3, GLSL 3.30 --- all DONE: freedreno, nv50, nvc0, r600, radeonsi, llvmpipe,
-   GL_ARB_explicit_attrib_location                       DONE (all drivers that support GLSL)
-   GL_ARB_occlusion_query2                               DONE (v3d, panfrost)
-   GL_ARB_sampler_objects                                DONE (all drivers)
--  GL_ARB_shader_bit_encoding                            DONE (v3d, panfrost)
--  GL_ARB_texture_rgb10_a2ui                             DONE (v3d, panfrost)
-+  GL_ARB_shader_bit_encoding                            DONE (v3d, panfrost, etnaviv/HALTI2)
-+  GL_ARB_texture_rgb10_a2ui                             DONE (v3d, panfrost, etnaviv/HALTI2)
-   GL_ARB_texture_swizzle                                DONE (v3d, vc4, panfrost, lima, etnaviv/HALTI0)
-   GL_ARB_timer_query                                    DONE (panfrost, v3d)
-   GL_ARB_instanced_arrays                               DONE (etnaviv/HALTI2, v3d, panfrost)
-
-</pre>]]></description>
-      <guid isPermaLink="false">http://:?commit=3276430e95275c7508a63ea5c610408042ad1a2c</guid>
-      <pubDate>Tue, 15 Sep 2026 05:44:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
