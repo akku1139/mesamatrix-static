@@ -5,6 +5,28 @@
     <link>http://:</link>
     <description>Show Mesa progress for the OpenGL, OpenGL ES, Vulkan and OpenCL drivers implementations into an easy to read HTML page.</description>
     <item>
+      <title><![CDATA[asahi: Implement basic GL_EXT_memory_object[_fd].]]></title>
+      <link>http://:?commit=9d2d0b8b098c1f9ca09dab6627f1373777318111</link>
+      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
+index d038cc5962b..9a031f3679f 100644
+--- a/docs/features.txt
++++ b/docs/features.txt
+@@ -328,8 +328,8 @@ Khronos, ARB, and OES extensions that are not part of any OpenGL or OpenGL ES ve
+   GL_EXT_conservative_depth                             DONE (all drivers that support GLES 3.0+)
+   GL_EXT_demote_to_helper_invocation                    DONE (crocus, freedreno/a5xx+, iris, nvc0, radeonsi, v3d, zink)
+   GL_EXT_depth_bounds_test                              DONE (freedreno/a6xx, nv50, nvc0, radeonsi, softpipe, zink, iris/gen12+)
+-  GL_EXT_memory_object                                  DONE (freedreno, radeonsi, llvmpipe, zink, d3d12, iris, crocus/gen7+)
+-  GL_EXT_memory_object_fd                               DONE (freedreno, radeonsi, llvmpipe, zink, iris, crocus/gen7+)
++  GL_EXT_memory_object                                  DONE (asahi, freedreno, radeonsi, llvmpipe, zink, d3d12, iris, crocus/gen7+)
++  GL_EXT_memory_object_fd                               DONE (asahi, freedreno, radeonsi, llvmpipe, zink, iris, crocus/gen7+)
+   GL_EXT_memory_object_win32                            DONE (zink, d3d12)
+   GL_EXT_mesh_shader                                    DONE (radeonsi/gfx10_3+, zink)
+   GL_EXT_multisampled_render_to_texture                 DONE (freedreno/a6xx, panfrost, zink, lima)
+</pre>]]></description>
+      <guid isPermaLink="false">http://:?commit=9d2d0b8b098c1f9ca09dab6627f1373777318111</guid>
+      <pubDate>Wed, 16 Dec 2026 14:53:02 +0000</pubDate>
+    </item>
+    <item>
       <title><![CDATA[radv: advertise VK_EXT_image_tiling_control]]></title>
       <link>http://:?commit=79f85603f6599b01e82addae7149b376cc54bc4e</link>
       <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
@@ -19,6 +41,7 @@ index da55cf01e24..d038cc5962b 100644
    VK_EXT_image_view_min_lod                             DONE (anv, hasvk, hk, lvp, nvk, panvk, radv, tu, vn)
    VK_EXT_index_type_uint8                               DONE (anv, hasvk, hk, kk, nvk, lvp, panvk, pvr, radv/gfx8+, tu, v3dv, vn)
    VK_EXT_legacy_dithering                               DONE (anv, panvk, tu, vn)
+
 </pre>]]></description>
       <guid isPermaLink="false">http://:?commit=79f85603f6599b01e82addae7149b376cc54bc4e</guid>
       <pubDate>Wed, 16 Dec 2026 10:30:27 +0000</pubDate>
