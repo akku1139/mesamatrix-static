@@ -5,6 +5,77 @@
     <link>http://:</link>
     <description>Show Mesa progress for the OpenGL, OpenGL ES, Vulkan and OpenCL drivers implementations into an easy to read HTML page.</description>
     <item>
+      <title><![CDATA[ir3: lower a3xx bit count and bitfield reverse]]></title>
+      <link>http://:?commit=226cae9286b53e3fb70d509238674f475566e934</link>
+      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
+index dd00c87130f..9d1b7e42efa 100644
+--- a/docs/features.txt
++++ b/docs/features.txt
+@@ -261,7 +261,7 @@ GLES3.1, GLSL ES 3.1 -- all DONE: freedreno/a5xx+, nvc0, r600, radeonsi, virgl,
+   GL_ARB_texture_storage_multisample                    DONE (all drivers that support GL_ARB_texture_multisample)
+   GL_ARB_vertex_attrib_binding                          DONE (all drivers)
+   GS5 Enhanced textureGather                            DONE (freedreno, crocus/gen7+)
+-  GS5 Packing/bitfield/conversion functions             DONE (freedreno/a5xx+, crocus/gen6+)
++  GS5 Packing/bitfield/conversion functions             DONE (freedreno/a3xx, freedreno/a5xx+, crocus/gen6+)
+   GL_EXT_shader_integer_mix                             DONE (all drivers that support GLSL)
+ 
+   Additional functionality not covered above:
+</pre>]]></description>
+      <guid isPermaLink="false">http://:?commit=226cae9286b53e3fb70d509238674f475566e934</guid>
+      <pubDate>Sat, 19 Dec 2026 02:24:03 +0000</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[pco, pvr: add support for depth clamping]]></title>
+      <link>http://:?commit=8a8d07fbcd85bc68927fc34889698bd5c95a639e</link>
+      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
+index a08b2fd11eb..dd00c87130f 100644
+--- a/docs/features.txt
++++ b/docs/features.txt
+@@ -548,7 +548,7 @@ Khronos extensions that are not part of any Vulkan version:
+   VK_KHR_cooperative_matrix                             DONE (anv, lvp, nvk/Turing+, panvk/v11+, radv/gfx11+, vn)
+   VK_KHR_copy_memory_indirect                           DONE (anv, lvp, nvk, panvk/v10+, radv/gfx8+)
+   VK_KHR_deferred_host_operations                       DONE (anv, hasvk, kk, lvp, radv, tu, vn)
+-  VK_KHR_depth_clamp_zero_one                           DONE (anv, nvk, panvk, radv, tu, vn)
++  VK_KHR_depth_clamp_zero_one                           DONE (anv, nvk, panvk, pvr, radv, tu, vn)
+   VK_KHR_device_address_commands                        DONE (anv, lvp, nvk, radv)
+   VK_KHR_device_fault                                   DONE (radv)
+   VK_KHR_display                                        DONE (anv, hasvk, hk, kk, nvk, panvk, pvr, radv, tu, v3dv, vn)
+@@ -628,7 +628,7 @@ Khronos extensions that are not part of any Vulkan version:
+   VK_EXT_debug_report                                   DONE (anv, dzn, hasvk, hk, kk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
+   VK_EXT_debug_utils                                    DONE (anv, dzn, hasvk, hk, kk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
+   VK_EXT_depth_bias_control                             DONE (anv, hk, lvp, nvk, panvk, radv, vn)
+-  VK_EXT_depth_clamp_control                            DONE (anv, hasvk, nvk, panvk, radv, tu, vn)
++  VK_EXT_depth_clamp_control                            DONE (anv, hasvk, nvk, panvk, pvr, radv, tu, vn)
+   VK_EXT_depth_clamp_zero_one                           DONE (anv, hasvk, nvk, panvk, pvr, radv, tu, v3dv/vc7+, vn)
+   VK_EXT_depth_clip_control                             DONE (anv, dzn, hasvk, hk, kk, lvp, nvk, panvk, radv, tu, v3dv, vn)
+   VK_EXT_depth_clip_enable                              DONE (anv, hasvk, hk, kk, lvp, nvk, panvk, pvr, radv, tu, v3dv/vc7+, vn)
+
+</pre>]]></description>
+      <guid isPermaLink="false">http://:?commit=8a8d07fbcd85bc68927fc34889698bd5c95a639e</guid>
+      <pubDate>Fri, 18 Dec 2026 12:59:57 +0000</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[etnaviv/layout: Add BGRA vertex fetch for B8G8R8A8_UNORM]]></title>
+      <link>http://:?commit=b5fa528e7454ef627760bf24ade1743848e88271</link>
+      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
+index 9a031f3679f..a08b2fd11eb 100644
+--- a/docs/features.txt
++++ b/docs/features.txt
+@@ -86,7 +86,7 @@ GL 3.2, GLSL 1.50 --- all DONE: freedreno, nv50, nvc0, r600, radeonsi, llvmpipe,
+ 
+   Core/compatibility profiles                           DONE
+   Geometry shaders                                      DONE (freedreno/a6xx, crocus)
+-  GL_ARB_vertex_array_bgra (BGRA vertex order)          DONE (v3d, panfrost, crocus)
++  GL_ARB_vertex_array_bgra (BGRA vertex order)          DONE (v3d, panfrost, crocus, etnaviv/HALTI0)
+   GL_ARB_draw_elements_base_vertex (Base vertex offset) DONE (v3d, vc4, panfrost, lima, crocus, etnaviv)
+   GL_ARB_fragment_coord_conventions (Frag shader coord) DONE (v3d, vc4, panfrost, lima, crocus, etnaviv)
+   GL_ARB_provoking_vertex (Provoking vertex)            DONE (v3d, vc4, panfrost, lima, crocus, etnaviv)
+
+</pre>]]></description>
+      <guid isPermaLink="false">http://:?commit=b5fa528e7454ef627760bf24ade1743848e88271</guid>
+      <pubDate>Fri, 18 Dec 2026 09:01:37 +0000</pubDate>
+    </item>
+    <item>
       <title><![CDATA[asahi: Implement basic GL_EXT_memory_object[_fd].]]></title>
       <link>http://:?commit=9d2d0b8b098c1f9ca09dab6627f1373777318111</link>
       <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
@@ -22,6 +93,7 @@ index d038cc5962b..9a031f3679f 100644
    GL_EXT_memory_object_win32                            DONE (zink, d3d12)
    GL_EXT_mesh_shader                                    DONE (radeonsi/gfx10_3+, zink)
    GL_EXT_multisampled_render_to_texture                 DONE (freedreno/a6xx, panfrost, zink, lima)
+
 </pre>]]></description>
       <guid isPermaLink="false">http://:?commit=9d2d0b8b098c1f9ca09dab6627f1373777318111</guid>
       <pubDate>Wed, 16 Dec 2026 14:53:02 +0000</pubDate>
@@ -2097,27 +2169,6 @@ index 7ee9357031b..c3bee16a0de 100644
 </pre>]]></description>
       <guid isPermaLink="false">http://:?commit=fb3853764b2f3f6065cff38656d46cb2b7507f17</guid>
       <pubDate>Mon, 21 Sep 2026 10:18:05 +0000</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[tu: Advertise VK_KHR_shader_quad_control]]></title>
-      <link>http://:?commit=825523d2eacd66b1179c5d744772adefa0550bd3</link>
-      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
-index 51e7eeac240..7ee9357031b 100644
---- a/docs/features.txt
-+++ b/docs/features.txt
-@@ -587,7 +587,7 @@ Khronos extensions that are not part of any Vulkan version:
-   VK_KHR_shader_constant_data                           DONE (anv, panvk, radv, vn)
-   VK_KHR_shader_fma                                     DONE (anv, kk, nvk, panvk, pvr, radv, vn)
-   VK_KHR_shader_maximal_reconvergence                   DONE (anv, hk, kk, lvp, nvk, panvk/v9+, radv, v3dv, vn)
--  VK_KHR_shader_quad_control                            DONE (anv, hk, lvp, nvk, panvk/v9+, radv, v3dv/vc7+, vn)
-+  VK_KHR_shader_quad_control                            DONE (anv, hk, lvp, nvk, panvk/v9+, radv, tu/a660+, v3dv/vc7+, vn)
-   VK_KHR_shader_relaxed_extended_instruction            DONE (anv, hasvk, hk, kk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
-   VK_KHR_shader_subgroup_uniform_control_flow           DONE (anv, hasvk, hk, kk, nvk, panvk/v9+, pvr, radv, tu, vn)
-   VK_KHR_shader_untyped_pointers                        DONE (anv, kk, nvk, panvk/v9+, radv, vn)
-
-</pre>]]></description>
-      <guid isPermaLink="false">http://:?commit=825523d2eacd66b1179c5d744772adefa0550bd3</guid>
-      <pubDate>Fri, 18 Sep 2026 13:19:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
