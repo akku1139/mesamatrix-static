@@ -5,6 +5,26 @@
     <link>http://:</link>
     <description>Show Mesa progress for the OpenGL, OpenGL ES, Vulkan and OpenCL drivers implementations into an easy to read HTML page.</description>
     <item>
+      <title><![CDATA[docs: list freedreno for coarse-grain buffer SVM]]></title>
+      <link>http://:?commit=ca8237152672a0380a06ad16a3b620e380f231cb</link>
+      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
+index 9d1b7e42efa..b4793f8df92 100644
+--- a/docs/features.txt
++++ b/docs/features.txt
+@@ -862,7 +862,7 @@ Rusticl Optional Core Features:
+ 
+ Rusticl Optional OpenCL 2.x Features:
+   Shared virtual memory                                 in progress
+-  - Coarse Grain Buffer                                 DONE (iris, radeonsi, llvmpipe)
++  - Coarse Grain Buffer                                 DONE (iris, radeonsi, llvmpipe, freedreno)
+   - Fine Grain Buffer                                   in progress
+   - System                                              DONE (nvc0, llvmpipe)
+   - clEnqueueSVMMigrateMem                              DONE
+</pre>]]></description>
+      <guid isPermaLink="false">http://:?commit=ca8237152672a0380a06ad16a3b620e380f231cb</guid>
+      <pubDate>Tue, 22 Dec 2026 05:08:39 +0000</pubDate>
+    </item>
+    <item>
       <title><![CDATA[ir3: lower a3xx bit count and bitfield reverse]]></title>
       <link>http://:?commit=226cae9286b53e3fb70d509238674f475566e934</link>
       <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
@@ -20,6 +40,7 @@ index dd00c87130f..9d1b7e42efa 100644
    GL_EXT_shader_integer_mix                             DONE (all drivers that support GLSL)
  
    Additional functionality not covered above:
+
 </pre>]]></description>
       <guid isPermaLink="false">http://:?commit=226cae9286b53e3fb70d509238674f475566e934</guid>
       <pubDate>Sat, 19 Dec 2026 02:24:03 +0000</pubDate>
@@ -2127,48 +2148,6 @@ index 43dde5358dc..cbe3f948801 100644
 </pre>]]></description>
       <guid isPermaLink="false">http://:?commit=e3f361606e3f2b307e24f220baa5ee72dcc20fe3</guid>
       <pubDate>Wed, 23 Sep 2026 08:19:09 +0000</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[panvk: Advertise VK_EXT_swapchain_colorspace]]></title>
-      <link>http://:?commit=eef8db800ac8d0c8b5e0e3f8849b29671cdbca1b</link>
-      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
-index c3bee16a0de..43dde5358dc 100644
---- a/docs/features.txt
-+++ b/docs/features.txt
-@@ -703,7 +703,7 @@ Khronos extensions that are not part of any Vulkan version:
-   VK_EXT_shader_tile_image                              DONE (panvk/v9+, vn)
-   VK_EXT_shader_uniform_buffer_unsized_array            DONE (anv, hk, nvk, panvk, radv, tu, vn)
-   VK_EXT_surface_maintenance1                           DONE (anv, hk, kk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
--  VK_EXT_swapchain_colorspace                           DONE (anv, hk, kk, lvp, nvk, pvr, radv, tu, v3dv, vn)
-+  VK_EXT_swapchain_colorspace                           DONE (anv, hk, kk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
-   VK_EXT_swapchain_maintenance1                         DONE (anv, hk, kk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
-   VK_EXT_transform_feedback                             DONE (anv, hasvk, hk, lvp, nvk, radv, tu, vn)
-   VK_EXT_vertex_attribute_divisor                       DONE (anv, dzn, hasvk, hk, kk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
-
-</pre>]]></description>
-      <guid isPermaLink="false">http://:?commit=eef8db800ac8d0c8b5e0e3f8849b29671cdbca1b</guid>
-      <pubDate>Mon, 21 Sep 2026 10:18:05 +0000</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[panvk: Advertise VK_KHR_incremental_present]]></title>
-      <link>http://:?commit=fb3853764b2f3f6065cff38656d46cb2b7507f17</link>
-      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
-index 7ee9357031b..c3bee16a0de 100644
---- a/docs/features.txt
-+++ b/docs/features.txt
-@@ -561,7 +561,7 @@ Khronos extensions that are not part of any Vulkan version:
-   VK_KHR_fragment_shading_rate                          DONE (anv/gen11+, nvk/Turing+, radv/gfx10.3+, tu/a7xx+, vn)
-   VK_KHR_get_display_properties2                        DONE (anv, hasvk, hk, kk, nvk, panvk, pvr, radv, tu, v3dv, vn)
-   VK_KHR_get_surface_capabilities2                      DONE (anv, dzn, hasvk, hk, kk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
--  VK_KHR_incremental_present                            DONE (anv, hasvk, hk, lvp, nvk, pvr, radv, tu, v3dv, vn)
-+  VK_KHR_incremental_present                            DONE (anv, hasvk, hk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
-   VK_KHR_internally_synchronized_queues                 DONE (anv, panvk, radv, tu)
-   VK_KHR_maintenance7                                   DONE (anv, hk, kk, lvp, nvk, panvk, pvr, radv, tu, vn)
-   VK_KHR_maintenance8                                   DONE (anv, hk, kk, lvp, nvk, panvk, radv, tu, vn)
-
-</pre>]]></description>
-      <guid isPermaLink="false">http://:?commit=fb3853764b2f3f6065cff38656d46cb2b7507f17</guid>
-      <pubDate>Mon, 21 Sep 2026 10:18:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
