@@ -5,6 +5,26 @@
     <link>http://:</link>
     <description>Show Mesa progress for the OpenGL, OpenGL ES, Vulkan and OpenCL drivers implementations into an easy to read HTML page.</description>
     <item>
+      <title><![CDATA[anv: Advertise VK_KHR_shader_abort]]></title>
+      <link>http://:?commit=388fffb96de1abc452a656fc4dea4d5733f412ff</link>
+      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
+index 7cbac9cfcd7..5239afca9cc 100644
+--- a/docs/features.txt
++++ b/docs/features.txt
+@@ -585,7 +585,7 @@ Khronos extensions that are not part of any Vulkan version:
+   VK_KHR_ray_tracing_pipeline                           DONE (anv/gfx12.5+, lvp, radv/gfx10.3+, vn)
+   VK_KHR_ray_tracing_position_fetch                     DONE (anv, lvp, radv/gfx10.3+, vn)
+   VK_KHR_robustness2                                    DONE (anv, hasvk, hk, kk, lvp, nvk, panvk/v10+, pvr, radv, tu, v3dv, vn)
+-  VK_KHR_shader_abort                                   DONE (radv)
++  VK_KHR_shader_abort                                   DONE (anv/gfx20+, radv)
+   VK_KHR_shader_bfloat16                                DONE (anv/gfx12.5+, radv/gfx12+, vn)
+   VK_KHR_shader_clock                                   DONE (anv, hasvk, lvp, nvk, panvk, radv, tu, vn)
+   VK_KHR_shader_constant_data                           DONE (anv, hk, panvk, radv, vn)
+</pre>]]></description>
+      <guid isPermaLink="false">http://:?commit=388fffb96de1abc452a656fc4dea4d5733f412ff</guid>
+      <pubDate>Thu, 31 Dec 2026 10:01:27 +0000</pubDate>
+    </item>
+    <item>
       <title><![CDATA[anv: Advertise VK_EXT_cooperative_matrix_maintenance1]]></title>
       <link>http://:?commit=dd5574cdd7788214e386b100aff669afe0bd6594</link>
       <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
@@ -20,6 +40,7 @@ index b4793f8df92..7cbac9cfcd7 100644
    VK_EXT_custom_border_color                            DONE (anv, hasvk, hk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
    VK_EXT_custom_resolve                                 DONE (kk, radv, tu)
    VK_EXT_debug_marker                                   DONE (anv, dzn, hasvk, hk, kk, lvp, nvk, panvk, pvr, radv, tu, v3dv, vn)
+
 </pre>]]></description>
       <guid isPermaLink="false">http://:?commit=dd5574cdd7788214e386b100aff669afe0bd6594</guid>
       <pubDate>Sun, 27 Dec 2026 23:59:27 +0000</pubDate>
@@ -1898,68 +1919,6 @@ index f26f888e244..72f41a5d7a2 100644
 </pre>]]></description>
       <guid isPermaLink="false">http://:?commit=39522975783687f374e17b5df051b5ff97428ec3</guid>
       <pubDate>Fri, 02 Oct 2026 13:36:58 +0000</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[panvk: Advertise VK_KHR_maintenance10]]></title>
-      <link>http://:?commit=21365fbaca1ff66877f826fe3ea24ff0ef29cd67</link>
-      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
-index ab3eed17fa3..f26f888e244 100644
---- a/docs/features.txt
-+++ b/docs/features.txt
-@@ -568,7 +568,7 @@ Khronos extensions that are not part of any Vulkan version:
-   VK_KHR_maintenance7                                   DONE (anv, hk, kk, lvp, nvk, panvk, pvr, radv, tu, vn)
-   VK_KHR_maintenance8                                   DONE (anv, hk, kk, lvp, nvk, panvk, radv, tu, vn)
-   VK_KHR_maintenance9                                   DONE (anv, hk, kk, lvp, nvk, panvk, radv, tu, vn)
--  VK_KHR_maintenance10                                  DONE (anv, hk, kk, lvp, nvk, radv, vn)
-+  VK_KHR_maintenance10                                  DONE (anv, hk, kk, lvp, nvk, panvk, radv, vn)
-   VK_KHR_maintenance11                                  DONE (anv, lvp, radv, vn)
-   VK_KHR_performance_query                              DONE (anv, radv/gfx10.3+, tu, v3dv)
-   VK_KHR_pipeline_binary                                DONE (anv, hk, nvk, panvk, radv)
-
-</pre>]]></description>
-      <guid isPermaLink="false">http://:?commit=21365fbaca1ff66877f826fe3ea24ff0ef29cd67</guid>
-      <pubDate>Fri, 02 Oct 2026 09:00:43 +0000</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[tu: implement VK_QCOM_rotated_copy_commands]]></title>
-      <link>http://:?commit=5d9cde042b0c11e67fbfa444ac1e7ef489f45dce</link>
-      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
-index 0437f35724d..ab3eed17fa3 100644
---- a/docs/features.txt
-+++ b/docs/features.txt
-@@ -754,6 +754,7 @@ Khronos extensions that are not part of any Vulkan version:
-   VK_QCOM_multiview_per_view_render_areas               DONE (tu)
-   VK_QCOM_multiview_per_view_viewports                  DONE (tu)
-   VK_QCOM_render_pass_shader_resolve                    DONE (tu)
-+  VK_QCOM_rotated_copy_commands                         DONE (tu)
-   VK_VALVE_fragment_density_map_layered                 DONE (tu)
-   VK_VALVE_mutable_descriptor_type                      DONE (anv, hasvk, hk, nvk, panvk/v9+, radv, tu, vn)
-   VK_VALVE_shader_mixed_float_dot_product               DONE (radv/{vega20,navi14,gfx10.3+})
-
-</pre>]]></description>
-      <guid isPermaLink="false">http://:?commit=5d9cde042b0c11e67fbfa444ac1e7ef489f45dce</guid>
-      <pubDate>Thu, 01 Oct 2026 09:58:02 +0000</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[docs: Add GLES3 line]]></title>
-      <link>http://:?commit=30da39187d8d3cf03c58ecd2bebb497b84501f51</link>
-      <description><![CDATA[<pre>diff --git a/docs/features.txt b/docs/features.txt
-index 5effcd80a10..0437f35724d 100644
---- a/docs/features.txt
-+++ b/docs/features.txt
-@@ -240,6 +240,8 @@ GL 4.6, GLSL 4.60 -- all DONE: radeonsi, virgl, zink, iris, crocus/gen7+, d3d12,
-   GL_ARB_transform_feedback_overflow_query              DONE (freedreno/a6xx+, nvc0, softpipe, crocus/gen6+, r600/evergreen+)
-   GL_KHR_no_error                                       DONE (all drivers)
- 
-+GLES3.0, GLSL ES 3.0 -- all DONE: freedreno, nv50, nvc0, r600, radeonsi, llvmpipe, softpipe, virgl, zink, d3d12, panfrost, asahi, iris, crocus/gen6+, v3d, etnaviv/HALTI5
-+
- These are the extensions cherry-picked to make GLES 3.1
- GLES3.1, GLSL ES 3.1 -- all DONE: freedreno/a5xx+, nvc0, r600, radeonsi, virgl, v3d, softpipe, llvmpipe, zink, panfrost, d3d12, iris, crocus/gen7.5+, asahi
- 
-
-</pre>]]></description>
-      <guid isPermaLink="false">http://:?commit=30da39187d8d3cf03c58ecd2bebb497b84501f51</guid>
-      <pubDate>Wed, 30 Sep 2026 17:20:58 +0000</pubDate>
     </item>
   </channel>
 </rss>

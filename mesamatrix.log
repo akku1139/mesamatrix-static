@@ -1384,3 +1384,4 @@
 [2026-12-22T11:54:25.721270+00:00] cli.parse.WARNING: URL "https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_shader_tile_image.html" is invalid (reason: "HTTP/1.1 403 Forbidden") [] []
 [2026-12-28T13:31:36.819850+00:00] cli.parse.WARNING: URL "https://docs.vulkan.org/refpages/latest/refpages/source/VK_EXT_image_compression_control_swapchain.html" is invalid (reason: "HTTP/1.1 403 Forbidden") [] []
 [2026-12-28T13:31:36.905704+00:00] cli.parse.WARNING: URL "https://docs.vulkan.org/refpages/latest/refpages/source/VK_ANDROID_external_format_resolve.html" is invalid (reason: "HTTP/1.1 403 Forbidden") [] []
+[2027-01-01T13:01:25.764868+00:00] cli.parse.WARNING: URL "https://docs.vulkan.org/refpages/latest/refpages/source/VK_QCOM_rotated_copy_commands.html" is invalid (reason: "HTTP/1.1 403 Forbidden") [] []
